@@ -60,17 +60,6 @@
 
 ---
 
-### 🐍 Contribuições
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diegomarcelo-dev/diegomarcelo-dev/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/diegomarcelo-dev/diegomarcelo-dev/output/github-contribution-grid-snake.svg" alt="Snake animation" />
-</picture>
- ##
-![Snake animation](https://github.com/diegomarcelo-dev/diegomarcelo-dev/blob/output/github-contribution-grid-snake.svg)
-  
-
-![developer](https://user-images.githubusercontent.com/70924661/221643544-ca4862a6-45e9-4d2d-b358-749759b88dfe.gif)
 
 
 <!--
